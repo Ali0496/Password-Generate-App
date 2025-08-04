@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Password Generator</h1>
+        <button id="theme__toggle" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+
+      <div class="password-box">
+        <div class="password-input">
+          <input type="password" id="password" readonly />
+          <button id="viewBtn" title="View password">
+            <i class="fa-solid fa-eye"></i>
+          </button>
+          <button id="copy__btn" title="Copy to clipboard">
+            <i class="fa-solid fa-copy"></i>
+          </button>
+        </div>
+
+        <div class="strength-meter">
+          <div class="strengtBar"></div>
+          <span id="strengthText">Weak</span>
+        </div>
+      </div>
+
+      <div class="settings">
+        <div class="settings-length">
+          <label for="lenght"
+            >Password Length: <span id="lenghtValue">12</span>
+          </label>
+          <input type="range" id="lenght" min="4" max="32" value="12" />
+        </div>
+
+        <div class="options">
+          <label
+            ><input type="checkbox" id="uppercase" checked /> Uppaercase Letters
+            (A-Z)</label
+          >
+          <label
+            ><input type="checkbox" id="lowercase" checked /> Lowercase Letters
+            (a-z)</label
+          >
+          <label
+            ><input type="checkbox" id="numbers" checked /> Numbers (0-9)</label
+          >
+          <label
+            ><input type="checkbox" id="symbols" /> Symbols (!@#$%^&*)</label
+          >
+        </div>
+      </div>
+
+      <button id="generateBtn">Generate Password</button>
+      <div class="history-section">
+        <h3>Password History <button id="clearHistory">Clear All</button></h3>
+        <ul id="historyList"></ul>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
